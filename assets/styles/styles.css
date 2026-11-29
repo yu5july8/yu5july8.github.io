@@ -15,10 +15,11 @@
   --secondary-bg: #eef3fb;
   --border: #d7dde6;
 
-  /* Bills-inspired palette */
-  --primary: #00338d;
+  --bills-blue: #00338d;
+  --bills-red: #c60c30;
+  --primary: var(--bills-blue);
   --primary-strong: #00245f;
-  --accent: #c60c30;
+  --accent: var(--bills-red);
 
   /* Accessibility preferences */
   --focus: #ffbf47;
@@ -267,27 +268,30 @@ p {
 }
 
 /* === SECTIONS === */
+#news,
 #current_project,
 #completed,
 #completed_class,
-#ongoing_class, #publications, #blog {
+#ongoing_class,
+#publications,
+#blog {
   padding: 20px;
   font-size: 1.1rem;
   margin-bottom: 20px;
 }
 
-/* News from the Field */
-#news {
-  --news-blue: #00338d;
-  --news-red: #c60c30;
-}
-
-#news-heading {
-  margin-bottom: 0;
+/* Bills title bars for all main sections */
+main > section > h2 {
   padding: 12px 16px;
   color: #fff;
-  background: var(--news-blue);
-  border-inline-start: 5px solid var(--news-red);
+  background: var(--bills-blue);
+  border-inline-start: 5px solid var(--bills-red);
+  border-radius: 8px;
+}
+
+/* Keep the News title bar attached to its list */
+#news-heading {
+  margin-bottom: 0;
   border-radius: 8px 8px 0 0;
 }
 
@@ -312,7 +316,7 @@ p {
   display: inline-block;
   padding: 2px 8px;
   color: #fff;
-  background: var(--news-blue);
+  background: var(--bills-blue);
   border-radius: 4px;
   font-size: 0.85em;
 }
@@ -336,6 +340,23 @@ li {
   gap: 40px;
   justify-content: space-around;
   margin-bottom: 20px;
+}
+
+.completed-more > summary {
+  width: fit-content;
+  max-width: 100%;
+  min-height: 44px;
+  padding: 10px 14px;
+  color: var(--primary);
+  background: var(--secondary-bg);
+  border: 1px solid var(--primary);
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.completed-more[open] > .two_column {
+  margin-top: 16px;
 }
 
 /* === PROJECT BOXES === */

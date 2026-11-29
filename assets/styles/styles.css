@@ -246,9 +246,11 @@ main {
 }
 
 h2 {
-  margin-bottom: 25px;
-  font-size: 1.6rem;
-  color: var(--primary-strong);
+  padding: 12px 16px;
+  color: #fff;
+  background: #00338d;
+  border-inline-start: 5px solid #c60c30;
+  border-radius: 8px;
 }
 
 p {

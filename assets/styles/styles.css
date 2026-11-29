@@ -265,7 +265,7 @@ p {
 }
 
 /* === SECTIONS === */
-#current_project,
+#news, #current_project,
 #completed,
 #completed_class,
 #ongoing_class, #publications, #blog {

@@ -32,7 +32,7 @@
 
 /* === BODY === */
 body {
-  font-family: 'Work Sans', Arial, sans-serif;
+  font-family: "Barlow", system-ui, sans-serif;
   background-color: var(--bg);
   color: var(--text);
   line-height: 1.6;
@@ -100,8 +100,8 @@ header {
   color: #fff;
 }
 
-.logic_text h1 {
-  font-family: "Barlow Condensed", "Work Sans", Arial, sans-serif;
+h1, h2, h3 {
+  font-family: "Barlow Condensed", "Barlow", system-ui, sans-serif;
   font-weight: 700;
 }
 

@@ -6,21 +6,26 @@
   padding: 0;
 }
 
-/* ==== THEME: NAVY + ORANGE ==== */
+/* ==== THEME: buffalo bills ==== */
 :root {
+  /* Page and cards */
   --bg: #ffffff;
   --text: #111111;
   --muted: #555555;
-
-  --primary: #0b3d91;       /* deep navy – links, headings, nav */
-  --primary-strong: #082e6d;/* darker hover/focus navy */
-  --secondary-bg: #eef2f7;  /* light cool gray-blue for boxes */
-  --accent: #f76902;        /* vibrant orange – progress bar, highlights */
+  --secondary-bg: #eef3fb;
   --border: #d7dde6;
-  --focus: #ffbf47; /* warm yellow focus ring with strong contrast */
-  --user-font-size: 100%;
+
+  /* Bills-inspired palette */
+  --primary: #00338d;
+  --primary-strong: #00245f;
+  --accent: #c60c30;
+
+  /* Accessibility preferences */
+  --focus: #ffbf47;
   --reading-highlight: #ffe08a;
   --reading-highlight-text: #111111;
+  --user-font-size: 100%;
+
   --content-width: 1200px;
 }
 
@@ -141,7 +146,7 @@ header #headshot {
   position: sticky;
   top: 0;
   background-color: var(--bg);
-  border-bottom: 2px solid var(--primary);
+  border-bottom: 2px solid var(--accent);
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
   z-index: 1000;
   width: 100%;
@@ -476,7 +481,7 @@ iframe {
 
 /* === FOOTER === */
 footer {
-  background-color: #041e54; /* deep navy for high contrast */
+  background-color: var(--primary);
   color: #ffffff;
   text-align: center;
   padding: 25px 15px;
@@ -503,7 +508,7 @@ footer a {
 }
 
 footer a:hover {
-  color: var(--accent); /* bright orange hover */
+  color: #ffff; 
   text-decoration: underline;
 } 
 
@@ -953,7 +958,7 @@ html.dark-mode {
   --primary: #9cc2ff;
   --primary-strong: #cfe0ff;
   --secondary-bg: #121826;
-  --accent: #ff8f3d;
+  --accent: #ff7187;
   --border: #526173;
   --focus: #ffd166;
   --reading-highlight: #ffd166;

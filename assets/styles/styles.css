@@ -265,13 +265,54 @@ p {
 }
 
 /* === SECTIONS === */
-#news, #current_project,
+#current_project,
 #completed,
 #completed_class,
 #ongoing_class, #publications, #blog {
   padding: 20px;
   font-size: 1.1rem;
   margin-bottom: 20px;
+}
+
+/* News from the Field */
+#news {
+  --news-blue: #00338d;
+  --news-red: #c60c30;
+}
+
+#news-heading {
+  margin-bottom: 0;
+  padding: 12px 16px;
+  color: #fff;
+  background: var(--news-blue);
+  border-inline-start: 5px solid var(--news-red);
+  border-radius: 8px 8px 0 0;
+}
+
+.news-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background: var(--secondary-bg);
+  border: 1px solid var(--border);
+  border-radius: 0 0 8px 8px;
+}
+
+.news-list li {
+  padding: 12px 16px;
+}
+
+.news-list li + li {
+  border-top: 1px solid var(--border);
+}
+
+.news-list time {
+  display: inline-block;
+  padding: 2px 8px;
+  color: #fff;
+  background: var(--news-blue);
+  border-radius: 4px;
+  font-size: 0.85em;
 }
 
 /* === LISTS === */

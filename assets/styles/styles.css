@@ -767,6 +767,7 @@ footer img[alt*="ORCID"] {
   border-radius: 8px;
   box-shadow: 0 2px 8px rgba(11, 61, 145, 0.1);
   font-size: 16px;
+  font-family: inherit;
 }
 
 /* Match the main section only when expanded */
@@ -864,7 +865,7 @@ footer img[alt*="ORCID"] {
   background: var(--bg);
   border: 2px solid var(--primary);
   border-radius: 6px;
-  font: inherit;
+  font-family: inherit;
   font-size: 0.95rem;
   font-weight: 600;
   line-height: 1.2;

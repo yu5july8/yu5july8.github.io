@@ -85,7 +85,8 @@ header {
   display: grid;
   grid-template-columns: auto auto;
   grid-template-rows: auto auto;
-  background-color: rgba(0, 0, 0, 0.8);
+  background-color: var(--primary);
+  border-bottom: 4px solid var(--accent);
   position: absolute;
   left: 50px;
   bottom: 10px;
@@ -97,6 +98,11 @@ header {
 .logic_text {
   font-size: 1.5rem;
   color: #fff;
+}
+
+.logic_text h1 {
+  font-family: "Barlow Condensed", "Work Sans", Arial, sans-serif;
+  font-weight: 700;
 }
 
 .logic_text p {
@@ -482,6 +488,7 @@ iframe {
 /* === FOOTER === */
 footer {
   background-color: var(--primary);
+  border-top: 3px solid #c60c30;
   color: #ffffff;
   text-align: center;
   padding: 25px 15px;

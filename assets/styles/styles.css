@@ -386,6 +386,19 @@ li {
   transition: ease 0.3s;
 }
 
+.dialog-trigger {
+  max-width: 100%;
+  padding: 0.25em 0.125em;
+  border: 0;
+  background: none;
+  color: var(--primary);
+  font: inherit;
+  text-align: start;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+  cursor: pointer;
+}
+
 /* Overlay */
 .modal {
   display: none;

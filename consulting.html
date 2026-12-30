@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Education &amp; Career Consulting | Yugo Iwamoto</title>
+  <meta name="description"
+        content="Education and career consulting in English and Japanese, including graduate school applications and job searches.">
+  <link rel="icon" href="assets/images/icon.ico">
+  <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&amp;family=Barlow+Condensed:wght@700&amp;display=swap">
+  <link rel="stylesheet" href="assets/styles/styles.css">
+  <script src="assets/scripts/scripts.js" defer></script>
+
+  <style>
+    .consulting-section {
+      padding: 20px;
+    }
+
+    .consulting-form {
+      display: grid;
+      gap: 1rem;
+      max-width: 42rem;
+    }
+
+    .consulting-field {
+      display: grid;
+      gap: 0.35rem;
+    }
+
+    .consulting-field label {
+      font-weight: 700;
+    }
+
+    .consulting-field input,
+    .consulting-field select,
+    .consulting-field textarea {
+      width: 100%;
+      min-width: 0;
+      min-height: 44px;
+      padding: 0.65rem;
+      color: var(--text);
+      background: var(--bg);
+      border: 1px solid var(--muted);
+      border-radius: 6px;
+      font: inherit;
+    }
+
+    .consulting-field textarea {
+      resize: vertical;
+    }
+
+    .consulting-form button {
+      justify-self: start;
+      min-height: 44px;
+      padding: 0.65rem 1rem;
+      color: #fff;
+      background: var(--bills-blue, #00338d);
+      border: 1px solid transparent;
+      border-radius: 6px;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div id="progress-bar" aria-hidden="true"></div>
+
+  <!-- Paste your existing Accessibility tools panel here. -->
+
+  <main id="main" tabindex="-1">
+    <p><a href="index.html#about">Back to Yugo’s homepage</a></p>
+    <h1>Education &amp; Career Consulting</h1>
+    <p>
+      <a href="#consulting-ja" lang="ja">日本語で読む</a>
+      · <a href="#inquiry">Inquiry form</a>
+    </p>
+
+    <section id="consulting-en" class="consulting-section"
+             aria-labelledby="consulting-en-title">
+      <h2 id="consulting-en-title">How I can help</h2>
+      <p>
+        If you’re considering graduate school, preparing for a job search,
+        or figuring out your next step, I can help you clarify your goals
+        and make a plan. Consultations are available in English and Japanese.
+      </p>
+      <ul>
+        <li><strong>Graduate school:</strong> Compare programs, plan your
+          applications, and get feedback on your statement of purpose.</li>
+        <li><strong>Job search:</strong> Get feedback on your résumé or CV,
+          prepare for interviews, and practice talking about your experience.</li>
+        <li><strong>Career planning:</strong> Explore possible directions and
+          decide which steps to take next.</li>
+      </ul>
+    </section>
+
+    <section id="consulting-ja" class="consulting-section" lang="ja"
+             aria-labelledby="consulting-ja-title">
+      <h2 id="consulting-ja-title">進学・キャリア相談</h2>
+      <p>
+        大学院への進学、就職活動、今後のキャリアについて、
+        目標や悩みを一緒に整理し、次に何をするかを考えます。
+        日本語・英語のどちらでもご相談いただけます。
+      </p>
+      <ul>
+        <li><strong>大学院進学：</strong>志望校の比較、出願計画、
+          志望理由書へのフィードバック</li>
+        <li><strong>就職活動：</strong>英文履歴書・CVへのフィードバック、
+          面接対策、これまでの経験の伝え方</li>
+        <li><strong>キャリア相談：</strong>今後の選択肢を整理し、
+          自分に合った次の一歩を考える</li>
+      </ul>
+      <p><a href="#inquiry">お問い合わせフォームへ</a></p>
+    </section>
+
+    <section id="inquiry" class="consulting-section"
+             aria-labelledby="inquiry-title">
+      <h2 id="inquiry-title">Inquiries <span lang="ja">／ お問い合わせ</span></h2>
+
+      <p id="inquiry-help">
+        Tell me what you’d like help with. The form opens an email draft;
+        it does not send it. Please don’t include sensitive information or
+        attach application documents in your first message.
+      </p>
+      <p lang="ja">
+        ご相談の概要をお聞かせください。フォームを使うとメールの下書きが開きます。
+        内容をご確認のうえ、ご自身で送信してください。
+        初回のお問い合わせでは、機密性の高い情報や出願書類はお送りにならないでください。
+      </p>
+
+      <form id="consulting-form" aria-describedby="inquiry-help" hidden>
+        <div class="consulting-form">
+          <div class="consulting-field">
+            <label for="inquiry-name">
+              Name <span lang="ja">／ お名前</span>
+            </label>
+            <input id="inquiry-name" name="name" autocomplete="name"
+                   maxlength="120" required>
+          </div>
+
+          <div class="consulting-field">
+            <label for="inquiry-language">
+              Preferred language <span lang="ja">／ ご希望の言語</span>
+            </label>
+            <select id="inquiry-language" name="language">
+              <option value="English">English</option>
+              <option value="Japanese" lang="ja">日本語</option>
+            </select>
+          </div>
+
+          <div class="consulting-field">
+            <label for="inquiry-topic">
+              Topic <span lang="ja">／ ご相談内容</span>
+            </label>
+            <select id="inquiry-topic" name="topic" required>
+              <option value="">Choose a topic / 選択してください</option>
+              <option>Graduate school / 大学院進学</option>
+              <option>Job search / 就職活動</option>
+              <option>Career planning / キャリア相談</option>
+              <option>Other / その他</option>
+            </select>
+          </div>
+
+          <div class="consulting-field">
+            <label for="inquiry-message">
+              Brief message <span lang="ja">／ ご相談の概要</span>
+            </label>
+            <textarea id="inquiry-message" name="message" rows="5"
+                      maxlength="500" required></textarea>
+          </div>
+
+          <button type="submit">
+            Open email draft <span lang="ja">／ メールの下書きを開く</span>
+          </button>
+        </div>
+      </form>
+
+      <p>
+        Prefer to email directly? <span lang="ja">メールで直接お問い合わせ：</span>
+        <a href="mailto:yiwamoto@gmu.edu">yiwamoto@gmu.edu</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p><a href="index.html">Yugo Iwamoto</a></p>
+  </footer>
+
+  <script>
+    const consultingForm = document.getElementById("consulting-form");
+
+    consultingForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      const data = new FormData(consultingForm);
+      const japanese = data.get("language") === "Japanese";
+      const subject = japanese ? "進学・キャリア相談" : "Consulting inquiry";
+      const body = [
+        `Name / お名前: ${data.get("name")}`,
+        `Preferred language / ご希望の言語: ${data.get("language")}`,
+        `Topic / ご相談内容: ${data.get("topic")}`,
+        "",
+        data.get("message")
+      ].join("\r\n");
+
+      window.location.href = "mailto:yiwamoto@gmu.edu"
+        + "?subject=" + encodeURIComponent(subject)
+        + "&body=" + encodeURIComponent(body);
+    });
+
+    consultingForm.hidden = false;
+  </script>
+</body>
+</html>

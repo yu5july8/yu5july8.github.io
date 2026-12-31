@@ -11,58 +11,6 @@
         href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&amp;family=Barlow+Condensed:wght@700&amp;display=swap">
   <link rel="stylesheet" href="assets/styles/styles.css">
   <script src="assets/scripts/scripts.js" defer></script>
-
-  <style>
-    .consulting-section {
-      padding: 20px;
-    }
-
-    .consulting-form {
-      display: grid;
-      gap: 1rem;
-      max-width: 42rem;
-    }
-
-    .consulting-field {
-      display: grid;
-      gap: 0.35rem;
-    }
-
-    .consulting-field label {
-      font-weight: 700;
-    }
-
-    .consulting-field input,
-    .consulting-field select,
-    .consulting-field textarea {
-      width: 100%;
-      min-width: 0;
-      min-height: 44px;
-      padding: 0.65rem;
-      color: var(--text);
-      background: var(--bg);
-      border: 1px solid var(--muted);
-      border-radius: 6px;
-      font: inherit;
-    }
-
-    .consulting-field textarea {
-      resize: vertical;
-    }
-
-    .consulting-form button {
-      justify-self: start;
-      min-height: 44px;
-      padding: 0.65rem 1rem;
-      color: #fff;
-      background: var(--bills-blue, #00338d);
-      border: 1px solid transparent;
-      border-radius: 6px;
-      font: inherit;
-      font-weight: 700;
-      cursor: pointer;
-    }
-  </style>
 </head>
 
 <body>
@@ -142,6 +90,19 @@
           </div>
 
           <div class="consulting-field">
+            <label for="inquiry-email">
+                Your email address <span lang="ja">／ メールアドレス</span>
+            </label>
+            <input
+                id="inquiry-email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                required
+            >
+          </div>
+
+          <div class="consulting-field">
             <label for="inquiry-language">
               Preferred language <span lang="ja">／ ご希望の言語</span>
             </label>
@@ -188,30 +149,5 @@
   <footer>
     <p><a href="index.html">Yugo Iwamoto</a></p>
   </footer>
-
-  <script>
-    const consultingForm = document.getElementById("consulting-form");
-
-    consultingForm.addEventListener("submit", (event) => {
-      event.preventDefault();
-
-      const data = new FormData(consultingForm);
-      const japanese = data.get("language") === "Japanese";
-      const subject = japanese ? "進学・キャリア相談" : "Consulting inquiry";
-      const body = [
-        `Name / お名前: ${data.get("name")}`,
-        `Preferred language / ご希望の言語: ${data.get("language")}`,
-        `Topic / ご相談内容: ${data.get("topic")}`,
-        "",
-        data.get("message")
-      ].join("\r\n");
-
-      window.location.href = "mailto:yiwamoto@gmu.edu"
-        + "?subject=" + encodeURIComponent(subject)
-        + "&body=" + encodeURIComponent(body);
-    });
-
-    consultingForm.hidden = false;
-  </script>
 </body>
 </html>

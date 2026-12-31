@@ -885,3 +885,26 @@ document.addEventListener("DOMContentLoaded", () => {
     speechRateInput?.setAttribute("disabled", "");
   }
 });
+
+const consultingForm = document.getElementById("consulting-form");
+
+    consultingForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      const data = new FormData(consultingForm);
+      const japanese = data.get("language") === "Japanese";
+      const subject = japanese ? "進学・キャリア相談" : "Consulting inquiry";
+      const body = [
+        `Name / お名前: ${data.get("name")}`,
+        `Preferred language / ご希望の言語: ${data.get("language")}`,
+        `Topic / ご相談内容: ${data.get("topic")}`,
+        "",
+        data.get("message")
+      ].join("\r\n");
+
+      window.location.href = "mailto:yiwamoto@gmu.edu"
+        + "?subject=" + encodeURIComponent(subject)
+        + "&body=" + encodeURIComponent(body);
+    });
+
+    consultingForm.hidden = false;
